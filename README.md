@@ -55,6 +55,34 @@ Topic (from a content calendar)
 - **B-roll:** Pexels (free). Swap to Storyblocks/Artgrid for premium footage.
 - **Assembly:** FFmpeg + Pillow (text overlays). Note: many FFmpeg builds lack the `drawtext` filter — this pipeline renders all text as PNG overlays to avoid that.
 
+## What it costs to run
+
+This is **not free** — you're paying per-tool subscriptions, not per-video. Costs scale with
+how much you produce and whether you add a talking avatar. Ballpark for a solo channel at
+~3 videos/week (prices are approximate and change — confirm current tiers):
+
+| Tool | Purpose | Typical monthly cost |
+|---|---|---|
+| LLM — Claude or Grok API | Scriptwriting/SEO | ~$5–20 (or $0 marginal if you use an existing chat subscription) |
+| ElevenLabs | Voiceover + voice clone | $22 (Creator, ~100k chars ≈ 10–12 videos) to $99 (Pro) |
+| Pexels | B-roll | **Free** |
+| YouTube Data + Analytics API | Upload + stats | **Free** |
+| FFmpeg + Python + Pillow | Assembly | **Free** (open source) |
+| HeyGen *(optional)* | Talking avatar | ~$29–89 depending on rendered minutes |
+| Canva *(optional)* | Thumbnails | Free tier works; Pro ~$15 |
+| Premium B-roll *(optional)* | Storyblocks/Artgrid | ~$30 |
+
+**Realistic totals:**
+- **Lean (no avatar):** ~$25–45/month — LLM + ElevenLabs + free tools. Fully functional faceless channel.
+- **Full (with avatar + premium footage):** ~$90–180/month — adds HeyGen, premium B-roll, Canva Pro.
+
+Plus **one-time setup effort** (a few hours: accounts, API keys, the YouTube OAuth, recording a
+voice-clone sample and — if using it — an avatar clip) and **~30 min/week** of human review to
+approve and publish each staged video. No per-video charge beyond the API usage above.
+
+> Watch two meters so a batch never fails mid-run: your **ElevenLabs character quota** and your
+> **HeyGen rendered-minutes** allowance. Check both before producing a week's videos.
+
 ## Notes on quality (hard-won)
 
 - Match B-roll to the narration topic **moment-to-moment** — mismatched stock footage is the #1 reason a video "looks AI-generated."
