@@ -1,0 +1,37 @@
+{
+  "slug": "example-video",
+  "caption_style": "modern",
+  "accent": "#00E5FF",
+  "voice_settings": {"stability": 0.6, "similarity_boost": 0.85, "style": 0.15},
+  "sections": [
+    {
+      "id": "s1_hook",
+      "label": "YOUR HOOK TITLE CARD",
+      "text": "Open with a claim, stat, or scene that creates stakes in the first ten seconds. No greeting. Promise the payoff they'll get by the end so leaving feels like a loss.",
+      "queries": ["topic-matched b-roll query one", "topic-matched b-roll query two", "topic-matched b-roll query three"],
+      "articles": ["https://example.com/a-source-backing-your-first-claim"]
+    },
+    {
+      "id": "s2_point1",
+      "label": "FIRST POINT",
+      "text": "Make your first point. Setup, tension, payoff. End on a transition that is itself a mini-hook so viewers stay for the next section.",
+      "queries": ["b-roll matching point one", "another matching clip"]
+    },
+    {
+      "id": "s3_point2",
+      "label": "SECOND POINT",
+      "text": "Second point, ideally with proof or a demo. Show, don't announce. Cite a source and it will appear on screen as a slow-pan screenshot.",
+      "queries": ["b-roll matching point two", "another matching clip"],
+      "articles": ["https://example.com/a-source-backing-point-two"]
+    },
+    {
+      "id": "s4_cta",
+      "label": "YOUR CTA",
+      "text": "Recap the one-sentence takeaway, give a single clear call to action, and end with your signature sign-off line so viewers start to recognize you.",
+      "queries": ["confident positive closing b-roll", "brand-appropriate ending clip"],
+      "callouts": [
+        {"text": "STEP 1: DO THIS FIRST", "start": 2.0, "end": 8.0}
+      ]
+    }
+  ]
+}
